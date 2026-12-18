@@ -1,0 +1,9 @@
+name: pluto 
+channels: 
+  - conda-forge
+dependencies: 
+  - python=3.11
+  - numpy
+  - libiio=0.26
+  - pylibiio=0.26
+  - pyadi-iio
